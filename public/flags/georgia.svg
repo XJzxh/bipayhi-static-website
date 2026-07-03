@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2" width="100%" height="100%">
+  <!-- White base -->
+  <rect width="3" height="2" fill="#fff"/>
+  <!-- Large red cross (center vertical + horizontal) -->
+  <rect x="1.3" y="0" width="0.4" height="2" fill="#da291c"/>
+  <rect x="0" y="0.8" width="3" height="0.4" fill="#da291c"/>
+  <!-- Small red crosses in each quadrant -->
+  <!-- Top-left -->
+  <rect x="0.5" y="0.18" width="0.22" height="0.4" fill="#da291c"/>
+  <rect x="0.39" y="0.29" width="0.44" height="0.18" fill="#da291c"/>
+  <!-- Top-right -->
+  <rect x="2.28" y="0.18" width="0.22" height="0.4" fill="#da291c"/>
+  <rect x="2.17" y="0.29" width="0.44" height="0.18" fill="#da291c"/>
+  <!-- Bottom-left -->
+  <rect x="0.5" y="1.42" width="0.22" height="0.4" fill="#da291c"/>
+  <rect x="0.39" y="1.53" width="0.44" height="0.18" fill="#da291c"/>
+  <!-- Bottom-right -->
+  <rect x="2.28" y="1.42" width="0.22" height="0.4" fill="#da291c"/>
+  <rect x="2.17" y="1.53" width="0.44" height="0.18" fill="#da291c"/>
+</svg>

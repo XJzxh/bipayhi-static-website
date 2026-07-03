@@ -1,0 +1,261 @@
+@import "tailwindcss";
+
+/* ─── Dark mode variant (Tailwind v4) ─── */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-navy-50: #f0f3f9;
+  --color-navy-100: #d9e0ef;
+  --color-navy-200: #b3c0df;
+  --color-navy-300: #869bc8;
+  --color-navy-400: #5c77ae;
+  --color-navy-500: #3f5a94;
+  --color-navy-600: #314679;
+  --color-navy-700: #2a3b63;
+  --color-navy-800: #071533;
+  --color-navy-900: #040b1e;
+  --color-accent: #3b82f6;
+  --color-mint: #34d399;
+  --color-cyan: #22d3ee;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--color-navy-800);
+  background: #ffffff;
+}
+
+.dark body,
+body.dark {
+  color: #d9e0ef;
+  background: #040b1e;
+}
+
+/* ─── Reduced motion ─── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ─── Smooth theme transitions (exclude transforms/animations) ─── */
+*,
+*::before,
+*::after {
+  @apply transition-colors duration-200;
+}
+
+/* ─── Shared animation utilities ─── */
+
+/* Entrance: fade + slide up */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Glow orb floating */
+@keyframes glowFloat {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  25% {
+    transform: translate(30px, -20px) scale(1.05);
+  }
+  50% {
+    transform: translate(-15px, 15px) scale(0.95);
+  }
+  75% {
+    transform: translate(20px, 25px) scale(1.02);
+  }
+}
+
+@keyframes glowFloatSlow {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(-25px, 30px) scale(1.04);
+  }
+  66% {
+    transform: translate(35px, -15px) scale(0.97);
+  }
+}
+
+/* Pulse dot (settlement route, status) */
+@keyframes pulseDot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* Slow scan line (for Hero dashboard card) */
+@keyframes scanLine {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(400%);
+  }
+}
+
+/* Data flow shimmer (for architecture lines) */
+@keyframes flowShimmer {
+  0% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.3;
+  }
+}
+
+/* Subtle grid background pattern */
+.bg-grid-subtle {
+  background-image:
+    linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.dark .bg-grid-subtle,
+.bg-grid-subtle.dark {
+  background-image:
+    linear-gradient(rgba(134, 155, 200, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(134, 155, 200, 0.06) 1px, transparent 1px);
+}
+
+/* Hero grid overlay */
+.bg-hero-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Network node pattern (for partner ecosystem bg) */
+.bg-network-dots {
+  background-image: radial-gradient(circle, rgba(59, 130, 246, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.dark .bg-network-dots,
+.bg-network-dots.dark {
+  background-image: radial-gradient(circle, rgba(134, 155, 200, 0.08) 1px, transparent 1px);
+}
+
+/* Button glow */
+.btn-glow {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-glow::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: -1;
+  background: radial-gradient(ellipse at 50% 50%, rgba(52, 211, 153, 0.25), transparent 70%);
+}
+
+.btn-glow:hover::after {
+  opacity: 1;
+}
+
+/* Card hover lift + border glow */
+.card-hover {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.dark .card-hover:hover {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card-hover:hover {
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* Button hover scale */
+.btn-scale {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.btn-scale:hover {
+  transform: scale(1.03);
+}
+
+/* ===== Animation class utilities ===== */
+.animate-fade-up {
+  animation: fadeUp 0.7s ease-out both;
+}
+
+.animate-fade-down {
+  animation: fadeDown 0.6s ease-out both;
+}
+
+.animate-glow-float {
+  animation: glowFloat 16s ease-in-out infinite;
+}
+
+.animate-glow-float-slow {
+  animation: glowFloatSlow 22s ease-in-out infinite;
+}
+
+.animate-pulse-dot {
+  animation: pulseDot 2s ease-in-out infinite;
+}
+
+.animate-scan-line {
+  animation: scanLine 4s linear infinite;
+}
+
+.animate-flow-shimmer {
+  animation: flowShimmer 2.5s ease-in-out infinite;
+}

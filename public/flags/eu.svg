@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5 3" width="100%" height="100%">
+  <!-- Blue base -->
+  <rect width="5" height="3" fill="#003399"/>
+  <!-- 12 gold stars in a circle -->
+  <g fill="#ffcc00" transform="translate(2.5,1.5)">
+    <circle cx="0" cy="-1.05" r="0.15"/>
+    <circle cx="0.525" cy="-0.909" r="0.15"/>
+    <circle cx="0.909" cy="-0.525" r="0.15"/>
+    <circle cx="1.05" cy="0" r="0.15"/>
+    <circle cx="0.909" cy="0.525" r="0.15"/>
+    <circle cx="0.525" cy="0.909" r="0.15"/>
+    <circle cx="0" cy="1.05" r="0.15"/>
+    <circle cx="-0.525" cy="0.909" r="0.15"/>
+    <circle cx="-0.909" cy="0.525" r="0.15"/>
+    <circle cx="-1.05" cy="0" r="0.15"/>
+    <circle cx="-0.909" cy="-0.525" r="0.15"/>
+    <circle cx="-0.525" cy="-0.909" r="0.15"/>
+  </g>
+</svg>
