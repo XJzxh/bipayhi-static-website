@@ -16,7 +16,7 @@ import {
 
 export type Theme = "light" | "dark";
 
-const KEY = "bipayhi-theme";
+const KEY = "hipayhi-theme";
 
 interface ThemeCtx {
   theme: Theme;

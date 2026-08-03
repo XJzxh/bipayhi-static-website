@@ -25,10 +25,6 @@ export default function HeroVisualCard() {
           {/* ── Header ── */}
           <div className="flex items-center justify-between mb-4">
             <span className="text-sm sm:text-base font-bold text-white tracking-tight">{v.title}</span>
-            <span className="flex items-center gap-1.5 flex-shrink-0">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse-dot" />
-              <span className="text-[10px] sm:text-xs text-emerald-400 font-semibold tracking-wide uppercase">Live</span>
-            </span>
           </div>
 
           {/* Section title */}
@@ -45,39 +41,23 @@ export default function HeroVisualCard() {
             {v.multiChainRails.map((rail) => {
               const isActive =
                 rail.status.toLowerCase().includes("active") ||
-                rail.status === "可用" ||
-                rail.status === "აქტიური";
+                rail.status.toLowerCase().includes("actif") ||
+                rail.status === "可用";
               return (
                 <div
                   key={rail.chain}
                   className="flex items-center gap-3 py-2.5 sm:py-3 -mx-1 rounded-lg transition-colors hover:bg-white/[0.02]"
                 >
-                  {/* Chain icon — inline SVG for TRON, Image for others */}
-                  {rail.chain === "TRON" ? (
-                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#EB0029] shadow-sm">
-                      <svg viewBox="0 0 40 40" className="h-6 w-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <path d="M8.5 8.5L31.5 13L24.2 33L8.5 8.5Z" stroke="white" strokeWidth="2.6" strokeLinejoin="round"/>
-                        <path d="M8.5 8.5L20.3 18.5L31.5 13" stroke="white" strokeWidth="2.6" strokeLinejoin="round"/>
-                        <path d="M20.3 18.5L24.2 33" stroke="white" strokeWidth="2.6" strokeLinejoin="round"/>
-                      </svg>
-                    </div>
-                  ) : (
-                    <div className={`rounded-full flex items-center justify-center flex-shrink-0 overflow-hidden shadow-sm w-9 h-9 ${
-                      rail.chain === "Ethereum" ? "bg-white" :
-                      rail.chain === "BNB Chain" ? "bg-[#F0B90B]" :
-                      rail.chain === "Polygon" ? "bg-white" :
-                      rail.chain === "Solana" ? "bg-white" :
-                      "bg-white/10"
-                    }`}>
-                      <Image
-                        src={rail.iconPath}
-                        alt={rail.chain}
-                        width={24}
-                        height={24}
-                        className="w-6 h-6"
-                      />
-                    </div>
-                  )}
+                  {/* Chain icon */}
+                  <div className="rounded-full flex items-center justify-center flex-shrink-0 overflow-hidden shadow-sm w-9 h-9 bg-white">
+                    <Image
+                      src={rail.iconPath}
+                      alt={rail.chain}
+                      width={24}
+                      height={24}
+                      className="w-6 h-6"
+                    />
+                  </div>
 
                   {/* Chain name */}
                   <span className="text-sm sm:text-base font-semibold text-white w-[68px] sm:w-20 flex-shrink-0">

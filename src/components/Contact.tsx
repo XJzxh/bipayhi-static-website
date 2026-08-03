@@ -36,7 +36,7 @@ export default function Contact() {
       return;
     }
 
-    const subject = encodeURIComponent("BIPAYHI Website Inquiry");
+    const subject = encodeURIComponent("HIPAYHI Website Inquiry");
     const body = encodeURIComponent(
       `${CONTACT.mailtoBodyFields.name}: ${fields.name}\n` +
       `${CONTACT.mailtoBodyFields.email}: ${fields.email}\n` +
@@ -44,7 +44,7 @@ export default function Contact() {
       `${CONTACT.mailtoBodyFields.message}:\n${fields.message}`
     );
 
-    window.location.href = `mailto:support@bipayhi.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:support@hipayhi.com?subject=${subject}&body=${body}`;
   };
 
   const { name, email, company, message } = CONTACT.fields;

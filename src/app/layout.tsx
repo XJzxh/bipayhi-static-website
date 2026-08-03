@@ -11,13 +11,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "BIPAYHI — Regulated Stablecoin Liquidity and Settlement Infrastructure",
+  title: "HIPAYHI — CAD & USDC Wallet for Canada",
   description:
-    "Regulated digital asset liquidity and settlement infrastructure for stablecoin conversion and cross-border settlement.",
+    "A Canadian CAD and USDC wallet platform for deposits, conversion, withdrawals, and planned payment features.",
   icons: {
-    icon: "/Bipayhi_icon.png",
-    shortcut: "/Bipayhi_icon.png",
-    apple: "/Bipayhi_icon.png",
+    icon: [{ url: "/hipayhi-icon.png", type: "image/png", sizes: "256x256" }],
+    shortcut: "/hipayhi-icon.png",
+    apple: "/hipayhi_logo.png",
   },
 };
 

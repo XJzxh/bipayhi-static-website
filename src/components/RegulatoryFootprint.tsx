@@ -7,8 +7,8 @@ export default function RegulatoryFootprint() {
   const [ref, inView] = useInView();
   const { REGULATORY } = useContent();
 
-  const isLicensed = (status: string) =>
-    status === "Licensed" || status === "已获牌照" || status === "ლიცენზირებული";
+  const isRegistered = (status: string) =>
+    status === "Registered" || status === "已注册" || status === "Enregistré";
 
   return (
     <section className="relative py-20 md:py-28 bg-navy-50 dark:bg-navy-900/50 overflow-hidden">
@@ -44,14 +44,14 @@ export default function RegulatoryFootprint() {
         </div>
 
         {/* Jurisdiction cards */}
-        <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="mt-12 max-w-xl mx-auto">
           {REGULATORY.jurisdictions.map((j, i) => {
-            const licensed = isLicensed(j.status);
+            const registered = isRegistered(j.status);
             return (
               <div
                 key={j.country}
                 className={`relative card-hover rounded-2xl bg-white dark:bg-navy-800 border p-6 shadow-sm hover:shadow-xl transition-all duration-700 ${
-                  licensed
+                  registered
                     ? "border-navy-100/80 dark:border-navy-700 hover:border-emerald-400/40"
                     : "border-navy-100/80 dark:border-navy-700 hover:border-amber-400/40"
                 } ${
@@ -74,13 +74,13 @@ export default function RegulatoryFootprint() {
                 {/* Status badge */}
                 <span
                   className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold tracking-wide border ${
-                    licensed
+                    registered
                       ? "bg-emerald-50 dark:bg-emerald-900/25 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-700/60"
                       : "bg-amber-50 dark:bg-amber-900/25 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-700/60"
                   }`}
                 >
-                  {/* Shield icon for licensed, clock icon for planned */}
-                  {licensed ? (
+                  {/* Shield icon for registered, clock icon for planned */}
+                  {registered ? (
                     <svg className="w-3 h-3" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
                     </svg>

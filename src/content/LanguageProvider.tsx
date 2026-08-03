@@ -15,14 +15,14 @@ import {
 } from "react";
 import en from "./siteContent.en";
 import zh from "./siteContent.zh";
-import ka from "./siteContent.ka";
+import fr from "./siteContent.fr";
 import type { SiteContent } from "./types";
 
-export type Lang = "en" | "zh" | "ka";
+export type Lang = "en" | "zh" | "fr";
 
-const KEY = "bipayhi-lang";
+const KEY = "hipayhi-lang";
 
-const CONTENT: Record<Lang, SiteContent> = { en, zh, ka };
+const CONTENT: Record<Lang, SiteContent> = { en, zh, fr };
 
 /* ─────── Context ─────── */
 interface LangCtx {
@@ -49,7 +49,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const saved = localStorage.getItem(KEY);
-    if (saved === "zh" || saved === "ka") {
+    if (saved === "zh" || saved === "fr") {
       setLangState(saved);
     }
     setMounted(true);

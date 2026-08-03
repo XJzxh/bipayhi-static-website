@@ -11,7 +11,9 @@ export function useInView(
   options?: IntersectionObserverInit
 ): [React.RefObject<HTMLDivElement | null>, boolean] {
   const ref = useRef<HTMLDivElement | null>(null);
-  const [inView, setInView] = useState(false);
+  // Content must remain visible even when IntersectionObserver is delayed or
+  // suspended by a background tab, browser power saving, or embedded preview.
+  const [inView, setInView] = useState(true);
 
   useEffect(() => {
     const el = ref.current;

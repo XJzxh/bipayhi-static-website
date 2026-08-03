@@ -2,13 +2,12 @@ import type { SiteContent } from "./types";
 
 const en: SiteContent = {
   BRAND: {
-    name: "BIPAYHI",
+    name: "HIPAYHI",
     shortName: "CM",
-    tagline:
-      "Regulated digital asset liquidity and settlement infrastructure for stablecoin conversion and cross-border settlement.",
-    email: "support@bipayhi.com",
-    logoPath: "/Bipayhi_icon.png",
-    iconPath: "/Bipayhi_icon.png",
+    tagline: "CAD and USDC wallet services for Canadian residents.",
+    email: "support@hipayhi.com",
+    logoPath: "/hipayhi_logo.png",
+    iconPath: "/hipayhi_logo.png",
   },
 
   NAV: {
@@ -22,147 +21,159 @@ const en: SiteContent = {
   },
 
   HERO: {
-    badge: "Regulated Digital Asset Infrastructure",
-    title: "Regulated Stablecoin Liquidity and Settlement Infrastructure",
+    badge: "Canadian CAD & USDC Wallet",
+    title: "Move between CAD and USDC with confidence",
     subtitle:
-      "BIPAYHI helps businesses and investors convert, move, and settle stablecoin liquidity across borders through structured digital asset infrastructure.",
-    ctaContact: "Discuss a Settlement Requirement",
-    ctaLearn: "Explore Infrastructure",
+      "HIPAYHI is a Canadian payment app for verified residents to deposit, hold, convert, and withdraw CAD and USDC through one account.",
+    ctaContact: "Contact HIPAYHI",
+    ctaLearn: "Explore Wallet Services",
   },
 
   ABOUT: {
     eyebrow: "About Us",
-    title: "Licensed digital asset settlement infrastructure",
+    title: "One account for CAD and USDC",
     paragraphs: [
-      "BIPAYHI is a regulated digital asset liquidity and settlement infrastructure provider serving businesses, investors, and cross-border transaction flows. The company focuses on stablecoin conversion, liquidity access, and documented settlement processes designed for real-world commercial activity.",
-      "Rather than speculative trading, BIPAYHI's infrastructure connects digital assets to real economic activity — stablecoin conversion, structured settlement records, compliance workflows, and documented transaction processes.",
+      "HIPAYHI is designed for Canadian residents aged 18 and older who need a clear way to move between Canadian dollars and USDC.",
+      "Through the mobile app and web dashboard, verified users can fund a CAD wallet by bank transfer, receive USDC, convert between CAD and USDC, withdraw funds, and access additional payment features as they become available.",
     ],
     stats: [
-      { label: "Stablecoin Conversion" },
-      { label: "Cross-Border Settlement" },
-      { label: "Compliance Workflow" },
-      { label: "Documented Processes" },
+      { label: "CAD Wallet" },
+      { label: "USDC Wallet" },
+      { label: "CAD ↔ USDC Conversion" },
+      { label: "Coming Soon" },
     ],
   },
 
   SERVICES: {
     eyebrow: "Our Services",
-    title: "What we offer",
+    title: "Wallet and payment services",
     description:
-      "Stablecoin liquidity and settlement services designed for regulated financial operations.",
+      "The HIPAYHI plan connects Canadian payment rails with a USDC wallet in one verified account.",
     cards: [
       {
-        title: "Stablecoin Conversion",
+        title: "CAD Deposits",
         description:
-          "Structured conversion between supported stablecoins and fiat-linked settlement needs, with pricing and execution processes designed for business use.",
-        icon: "refresh",
+          "Fund a HIPAYHI CAD Wallet by bank transfer, subject to verification, limits, and transaction screening.",
+        icon: "wallet",
       },
       {
-        title: "Cross-Border Settlement",
+        title: "USDC Deposits & Withdrawals",
         description:
-          "Settlement support for international transaction flows where traditional banking rails may introduce delays, friction, or regional limitations.",
+          "Receive or send USDC through supported Solana and Sui addresses, with wallet screening and withdrawal controls.",
         icon: "send",
       },
       {
-        title: "Liquidity Access",
+        title: "CAD ↔ USDC Conversion",
         description:
-          "Access to stablecoin liquidity through treasury management, exchange-based sourcing, and partner liquidity channels.",
-        icon: "layers",
+          "Convert between CAD and USDC inside the HIPAYHI ledger with a quote and spread shown before confirmation.",
+        icon: "refresh",
       },
       {
-        title: "Compliance-Supported Onboarding",
+        title: "CAD Withdrawals",
         description:
-          "KYC / KYB, transaction purpose review, documentation checks, and risk-based approval workflows before execution.",
-        icon: "user-check",
+          "Withdraw an eligible CAD balance to a Canadian bank account by bank transfer.",
+        icon: "currency",
+      },
+      {
+        title: "Coming Soon",
+        description:
+          "Additional everyday payment features are being prepared. Details will be announced when they are available.",
+        icon: "transfer",
+      },
+      {
+        title: "HIPAYHI Plus",
+        description:
+          "A planned subscription tier with higher limits, reduced conversion spreads, fee benefits, and priority support.",
+        icon: "chart",
       },
     ],
   },
 
   TECHNOLOGY: {
     eyebrow: "Technology & Security",
-    title: "Infrastructure built for institutional use",
+    title: "Technology for a dual-currency payment app",
     description:
-      "Designed to support controlled digital asset settlement operations with structured onboarding, liquidity coordination, transaction records, and reporting workflows.",
+      "The planned platform combines mobile and web access, CAD payment processing, USDC custody, compliance screening, and daily reconciliation.",
     features: [
       {
-        title: "Client Access",
+        title: "Mobile & Web Access",
         description:
-          "API-based access for quote requests, trade initiation, settlement instructions, and reporting. Role-based permissions and access controls for different user types.",
+          "A React Native mobile app and responsive web dashboard provide access to balances, deposits, conversion, withdrawals, upcoming payment features, and transaction history.",
       },
       {
-        title: "Compliance Layer",
+        title: "KYC & Transaction Screening",
         description:
-          "KYC / KYB verification, sanctions screening, transaction purpose review, and risk-based approval routing before execution.",
+          "Identity verification, sanctions checks, transaction monitoring, and risk-based review are required before and during account activity.",
       },
       {
-        title: "Liquidity Engine",
+        title: "CAD Payment Processing",
         description:
-          "Coordination of stablecoin liquidity across exchange, OTC, and treasury sources with automated routing and execution logic.",
+          "Bank-transfer instructions connect the user CAD Wallet with Canadian payment processing and safeguarded account flows.",
       },
       {
-        title: "Treasury & Settlement",
+        title: "USDC Custody & Monitoring",
         description:
-          "Multi-chain settlement execution for USDT and USDC, wallet management, transaction authorization, and balance reconciliation.",
+          "Cregis wallet infrastructure and blockchain monitoring support USDC deposits and withdrawals on Solana and Sui.",
       },
       {
-        title: "Reconciliation & Reporting",
+        title: "Safeguarding & Reconciliation",
         description:
-          "Transaction records, settlement confirmations, balance tracking, and periodic reporting for operational and audit purposes.",
+          "Daily balance reconciliation, safeguarding sweeps, transaction records, access controls, and incident procedures support accountable operations.",
       },
     ],
   },
 
   WHY_US: {
-    eyebrow: "Why BIPAYHI",
-    title: "A regulated approach to stablecoin operations",
+    eyebrow: "Why HIPAYHI",
+    title: "Built for CAD and USDC in Canada",
     description:
-      "BIPAYHI is designed for businesses that need stablecoin liquidity and settlement within a regulated, controlled operating framework.",
+      "HIPAYHI focuses on a defined Canadian use case: helping verified residents move between a CAD wallet and a USDC wallet.",
     visualCard: {
-      title: "Settlement Infrastructure Network",
+      title: "CAD & USDC Payment Flow",
       description:
-        "A structured digital asset infrastructure layer connecting compliance review, liquidity coordination, settlement execution, and reporting workflows.",
-      badges: ["KYC / KYB", "USDT / USDC", "Reporting", "Multi-chain"],
+        "A single account connects verified users, CAD payment rails, USDC wallets, internal conversion, withdrawals, and transaction records.",
+      badges: ["CAD Wallet", "USDC Wallet", "Bank Transfer", "KYC / AML"],
     },
     reasons: [
       {
-        title: "Multi-Jurisdiction Regulatory Footprint",
+        title: "Registered Canadian PSP & MSB",
         description:
-          "Licensed or registered in Georgia and Canada, with European Union expansion under regulatory review. Each jurisdiction is approached based on its specific framework and requirements.",
-        icon: "globe",
-      },
-      {
-        title: "Compliance-First Operating Model",
-        description:
-          "KYC / KYB verification, transaction purpose review, sanctions screening, and transaction monitoring built into the workflow before execution.",
+          "HIPAYHI is registered as a payment service provider with the Bank of Canada and as a money services business with FINTRAC. FINTRAC registration is not an endorsement or licence.",
         icon: "shield-check",
       },
       {
-        title: "Settlement-Focused Infrastructure",
+        title: "Transparent CAD–USDC Conversion",
         description:
-          "Infrastructure designed for stablecoin conversion, cross-border settlement, and documented processes — not speculative trading or retail services.",
+          "The quoted CAD–USDC conversion rate and applicable spread are shown before the user confirms an internal ledger exchange.",
         icon: "network",
       },
       {
-        title: "Operational Control & Reporting",
+        title: "Safeguarding & Monitoring",
         description:
-          "Reconciliation, internal controls, audit trails, and reporting capabilities designed for institutional counterparty oversight.",
+          "The operating model includes KYC, transaction screening, daily reconciliation, safeguarding arrangements, and documented incident procedures.",
         icon: "clipboard-list",
+      },
+      {
+        title: "Consumer-Focused Experience",
+        description:
+          "Deposits, conversion, withdrawals, upcoming payment features, limits, and transaction records are designed to be managed through one mobile and web experience.",
+        icon: "chart",
       },
     ],
   },
 
   CONTACT: {
     eyebrow: "Contact",
-    title: "Speak with our team",
+    title: "Questions about HIPAYHI?",
     description:
-      "Tell us about your liquidity, settlement, or digital asset conversion requirements. Our team will review your inquiry and follow up with the appropriate next steps.",
+      "Ask about CAD or USDC deposits, conversion, withdrawals, upcoming features, account eligibility, or the planned launch.",
     fields: {
       name: { label: "Name", placeholder: "Your name", required: true },
-      email: { label: "Email", placeholder: "you@company.com", required: true },
-      company: { label: "Company", placeholder: "Company name", required: false },
+      email: { label: "Email", placeholder: "you@example.com", required: true },
+      company: { label: "Phone (optional)", placeholder: "Your phone number", required: false },
       message: {
         label: "Message",
-        placeholder: "Describe your settlement scenario, expected transaction flow, or business requirements...",
+        placeholder: "Tell us what you would like to know about HIPAYHI...",
         required: true,
       },
     },
@@ -174,7 +185,7 @@ const en: SiteContent = {
     mailtoBodyFields: {
       name: "Name",
       email: "Email",
-      company: "Company",
+      company: "Phone",
       message: "Message",
     },
   },
@@ -188,119 +199,103 @@ const en: SiteContent = {
     ],
     copyright: "All rights reserved.",
     disclaimer:
-      "BIPAYHI provides digital asset liquidity and settlement services subject to applicable regulatory, compliance, and onboarding requirements.",
+      "HIPAYHI is a Bank of Canada-registered PSP and FINTRAC-registered MSB. FINTRAC registration does not constitute endorsement or licensing. Services remain subject to eligibility, launch availability, compliance review, and applicable terms.",
   },
 
   SEO: {
-    title:
-      "BIPAYHI — Regulated Stablecoin Liquidity and Settlement Infrastructure",
+    title: "HIPAYHI — CAD & USDC Wallet for Canada",
     description:
-      "BIPAYHI provides regulated digital asset liquidity, stablecoin conversion, and cross-border settlement infrastructure for businesses and investors.",
+      "A Canadian CAD and USDC wallet platform for deposits, conversion, withdrawals, and planned payment features.",
   },
 
   HERO_VISUAL: {
-    title: "Global Settlement Network",
-    subtitle: "Structured stablecoin liquidity infrastructure across connected settlement regions",
-    regions: ["North America", "Europe", "Asia", "Caucasus"],
-    stablecoinPanel: { tokens: "USDT / USDC", description: "Liquidity available" },
-    compliancePanel: { status: "KYC / KYB", description: "Verified" },
-    settlementPanel: { status: "Settlement route", description: "Active" },
-    multiChainPanel: { label: "Multi-chain", description: "Supported networks" },
-    footerNote: "Infrastructure monitoring — all systems nominal",
-    multiChainSectionTitle: "Multi-chain Stablecoin Rails",
+    title: "CAD & USDC Wallet",
+    subtitle: "A dual-currency payment account for Canadian residents",
+    regions: ["Canada"],
+    stablecoinPanel: { tokens: "CAD / USDC", description: "Dual-wallet account" },
+    compliancePanel: { status: "KYC / AML", description: "Verification required" },
+    settlementPanel: { status: "Internal conversion", description: "Quote before confirmation" },
+    multiChainPanel: { label: "USDC networks", description: "Planned launch support" },
+    footerNote: "Features are subject to launch availability and account eligibility",
+    multiChainSectionTitle: "USDC Deposit Networks",
     multiChainRails: [
-      { chain: "TRON", assets: "USDT", status: "Active", iconPath: "/chains/tron.svg" },
-      { chain: "Ethereum", assets: "USDT / USDC", status: "Active", iconPath: "/chains/ethereum.svg" },
-      { chain: "BNB Chain", assets: "USDT", status: "Active", iconPath: "/chains/bnb.svg" },
-      { chain: "Polygon", assets: "USDC", status: "Ready", iconPath: "/chains/polygon.svg" },
-      { chain: "Solana", assets: "USDC", status: "Ready", iconPath: "/chains/solana.svg" },
+      { chain: "Solana", assets: "USDC", status: "At launch", iconPath: "/chains/solana.svg" },
+      { chain: "Sui", assets: "USDC", status: "At launch", iconPath: "/chains/sui.png" },
     ],
-    chips: ["USDT", "USDC", "Multi-chain"],
+    chips: ["USDC", "Solana", "Sui"],
   },
 
   SERVICES_FLOW: {
-    title: "Settlement Flow",
+    title: "How it works",
     steps: [
-      "Client Request",
-      "KYC / KYB Review",
-      "Quote & Approval",
-      "Liquidity Execution",
-      "Reconciliation & Records",
+      "Create Account",
+      "Complete KYC",
+      "Fund CAD or USDC",
+      "Convert or Withdraw",
+      "Review Records",
     ],
   },
 
   TECH_ARCH: {
     title: "Architecture Overview",
     layers: [
-      "Client Access",
-      "Compliance Layer",
-      "Liquidity Engine",
-      "Treasury & Settlement",
-      "Reconciliation & Reporting",
+      "User App",
+      "KYC & AML",
+      "CAD & USDC Wallets",
+      "Payments & Custody",
+      "Reconciliation",
     ],
   },
 
   REGULATORY: {
     eyebrow: "Compliance",
-    title: "Regulatory Footprint",
+    title: "Registered in Canada",
     description:
-      "BIPAYHI is building regulated digital asset infrastructure across key jurisdictions, combining licensed operations with a structured expansion roadmap.",
+      "HIPAYHI holds current Canadian registrations relevant to the payment and virtual-currency services described in the business plan.",
     jurisdictions: [
-      {
-        country: "Georgia",
-        flagPath: "/flags/georgia.svg",
-        status: "Licensed",
-        description: "Digital asset service provider framework",
-      },
       {
         country: "Canada",
         flagPath: "/flags/canada.svg",
-        status: "Licensed",
-        description: "Digital asset and financial services compliance framework",
-      },
-      {
-        country: "European Union",
-        flagPath: "/flags/eu.svg",
-        status: "Planned Expansion",
-        description: "Regulatory pathway under review",
+        status: "Registered",
+        description: "Bank of Canada payment service provider and FINTRAC money services business registrations",
       },
     ],
   },
 
   PARTNERS: {
-    eyebrow: "Ecosystem",
-    title: "Partner Ecosystem",
+    eyebrow: "Service Model",
+    title: "Planned service providers",
     description:
-      "BIPAYHI works with financial, liquidity, compliance, custody, and technology service providers to support secure and scalable digital asset settlement operations.",
+      "The business plan identifies specialist providers for CAD payments, USDC custody, identity verification, transaction monitoring, and other upcoming services.",
     categories: [
       {
-        title: "Banking & Payment Partners",
+        title: "DCBank",
         description:
-          "Support for fiat access, settlement accounts, and payment connectivity.",
+          "Planned CAD bank-transfer processing and trust-account safeguarding support.",
         icon: "bank",
       },
       {
-        title: "Liquidity Providers",
+        title: "InterCash",
         description:
-          "Access to stablecoin liquidity, OTC execution, and exchange-based liquidity sourcing.",
+          "Planned support for additional payment features; availability and details will be announced when confirmed.",
         icon: "liquidity",
       },
       {
-        title: "Custody & Wallet Infrastructure",
+        title: "Cregis",
         description:
-          "Secure wallet operations, asset controls, and transaction authorization workflows.",
+          "Planned USDC wallet infrastructure, custody controls, and blockchain transfer support.",
         icon: "custody",
       },
       {
-        title: "KYC / AML Providers",
+        title: "Trulioo / Persona",
         description:
-          "Identity verification, sanctions screening, transaction monitoring, and risk review.",
+          "Planned identity verification, document checks, and onboarding support for Canadian residents.",
         icon: "kyc",
       },
       {
-        title: "Technology & API Integrations",
+        title: "Chainalysis",
         description:
-          "API connectivity, operational automation, reporting, and platform integrations.",
+          "Planned blockchain address screening and transaction monitoring for USDC activity.",
         icon: "api",
       },
     ],
@@ -308,44 +303,44 @@ const en: SiteContent = {
 
   GOVERNANCE: {
     eyebrow: "Governance",
-    title: "Operational Governance",
+    title: "Controls described in the business plan",
     description:
-      "BIPAYHI is designed with internal controls across legal, compliance, technology, liquidity, finance, operations, and audit functions to support regulated digital asset operations.",
+      "The operating model combines RPAA obligations, AML controls, safeguarding, reconciliation, vendor oversight, security, and incident response.",
     areas: [
       {
-        title: "Legal & Regulatory",
+        title: "RPAA Risk & Incident Response",
         description:
-          "Licensing in applicable jurisdictions with regulatory reporting, legal review, and external advisory support for expansion planning.",
+          "An operational risk and incident response framework with escalation, containment, records, and required reporting.",
         icon: "gavel",
       },
       {
-        title: "AML / Compliance",
+        title: "AML / KYC & FINTRAC Reporting",
         description:
-          "KYC / KYB procedures, sanctions screening, transaction monitoring, and periodic compliance reviews.",
+          "Identity verification, sanctions screening, transaction monitoring, enhanced review, and regulatory reporting when required.",
         icon: "shield-check",
       },
       {
-        title: "Technology & Security",
+        title: "Access & Wallet Security",
         description:
-          "Access controls, multi-signature wallet configurations, key management, and incident response procedures.",
+          "Role-based access, wallet authorization controls, key-management procedures, monitoring, backups, and recovery planning.",
         icon: "lock",
       },
       {
-        title: "Liquidity Operations",
+        title: "Safeguarding & Daily Sweeps",
         description:
-          "Exposure tracking, counterparty risk assessment, and settlement finality verification across liquidity channels.",
+          "Excess CAD and USDC balances are planned to move to designated safeguarding accounts above an operating buffer.",
         icon: "arrows",
       },
       {
-        title: "Finance & Reporting",
+        title: "Daily Reconciliation & Records",
         description:
-          "Settlement records, balance reconciliation, internal approval workflows, and operational reporting.",
+          "User ledgers are reconciled against bank and custodian balances, with transaction logs and audit trails retained.",
         icon: "chart-bar",
       },
       {
-        title: "Independent Audit",
+        title: "Vendor Oversight & Continuity",
         description:
-          "Periodic internal reviews, transaction sampling, process testing, and audit trail documentation for operational accountability.",
+          "Provider service levels, business continuity, disaster recovery, testing, and annual safeguarding confirmation are part of the planned controls.",
         icon: "clipboard-check",
       },
     ],

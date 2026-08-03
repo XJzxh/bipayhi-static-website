@@ -11,14 +11,14 @@ import type { Lang } from "@/content/LanguageProvider";
 const LANG_OPTIONS: { code: Lang; label: string }[] = [
   { code: "en", label: "English" },
   { code: "zh", label: "中文" },
-  { code: "ka", label: "ქართული" },
+  { code: "fr", label: "Français" },
 ];
 
 /* Short labels shown on the trigger button */
 const LANG_SHORT: Record<Lang, string> = {
   en: "EN",
   zh: "中文",
-  ka: "ქართული",
+  fr: "FR",
 };
 
 /* ─── Component ─── */
@@ -76,14 +76,17 @@ export default function Header() {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link href="#" className="flex items-center gap-3">
-            <Image
-              src={BRAND.iconPath}
-              alt={BRAND.name}
-              width={40}
-              height={40}
-              className="w-10 h-10 object-contain rounded-lg"
-            />
-            <span className="text-xl font-bold text-navy-800 dark:text-white tracking-wider">
+            <div className="relative h-9 w-20 sm:h-10 sm:w-24 overflow-hidden" aria-hidden="true">
+              <Image
+                src={BRAND.iconPath}
+                alt=""
+                fill
+                sizes="96px"
+                priority
+                className="object-cover scale-[1.7] brightness-0 dark:invert"
+              />
+            </div>
+            <span className="text-lg sm:text-xl font-bold text-navy-800 dark:text-white tracking-wider">
               {BRAND.name}
             </span>
           </Link>

@@ -49,11 +49,11 @@ function InfraNetworkDiagram({ inView }: { inView: boolean }) {
   const center = { x: 220, y: 120 };
 
   const nodes = [
-    { label: "Compliance Layer", x: 220, y: 30, type: "compliance" },
-    { label: "Client Access", x: 345, y: 68, type: "client" },
-    { label: "Settlement Layer", x: 325, y: 180, type: "settlement" },
-    { label: "Liquidity Layer", x: 115, y: 180, type: "liquidity" },
-    { label: "Reporting Layer", x: 95, y: 68, type: "reporting" },
+    { label: "KYC / AML", x: 220, y: 30, type: "compliance" },
+    { label: "USER APP", x: 345, y: 68, type: "client" },
+    { label: "CAD WALLET", x: 325, y: 180, type: "settlement" },
+    { label: "USDC WALLET", x: 115, y: 180, type: "liquidity" },
+    { label: "RECORDS", x: 95, y: 68, type: "reporting" },
   ];
 
   const nodeColor = (type: string) => {
@@ -104,7 +104,7 @@ function InfraNetworkDiagram({ inView }: { inView: boolean }) {
       <path d="M 220 30 Q 160 90 115 180" fill="none" stroke="rgba(52,211,153,0.1)" strokeWidth={0.7} />
       <path d="M 345 68 Q 355 120 325 180" fill="none" stroke="rgba(52,211,153,0.1)" strokeWidth={0.7} />
 
-      {/* Central BIPAYHI node — much bigger */}
+      {/* Central HIPAYHI node — much bigger */}
       <circle cx={center.x} cy={center.y} r={24} fill="rgba(52,211,153,0.08)" />
       <circle cx={center.x} cy={center.y} r={15} fill="rgba(52,211,153,0.2)" />
       <circle cx={center.x} cy={center.y} r={8} fill="#34d399" />
@@ -115,7 +115,7 @@ function InfraNetworkDiagram({ inView }: { inView: boolean }) {
         textAnchor="middle" fill="#6ee7b7"
         fontSize="10" fontWeight="bold" letterSpacing="1.5"
       >
-        BIPAYHI
+        HIPAYHI
       </text>
 
       {/* Peripheral nodes — much bigger */}
@@ -242,7 +242,6 @@ export default function WhyUs() {
           {/* ─── 4 reason cards (2/5 width desktop) ─── */}
           <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {WHY_US.reasons.map(({ title, description, icon }, i) => {
-              const chipLabels = ["Licensed", "KYC / KYB", "Settlement", "Reporting"];
               return (
                 <div
                   key={title}
@@ -255,9 +254,6 @@ export default function WhyUs() {
                     <div className="w-9 h-9 rounded-lg bg-blue-400/10 text-blue-300 flex items-center justify-center flex-shrink-0">
                       <ReasonIcon name={icon} />
                     </div>
-                    <span className="inline-flex items-center px-2 py-0.5 rounded text-[9px] font-semibold tracking-wide uppercase bg-navy-600/60 text-navy-300 border border-navy-500/40 flex-shrink-0">
-                      {chipLabels[i]}
-                    </span>
                   </div>
 
                   <h3 className="mt-4 text-base md:text-lg font-bold text-white leading-snug">

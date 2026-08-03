@@ -1,24 +1,22 @@
 /**
  * Static SEO metadata for Next.js App Router (must be statically analyzable).
- * i18n SEO strings for client-side use live in siteContent.en.ts / siteContent.zh.ts / siteContent.ka.ts.
+ * i18n SEO strings for client-side use live in siteContent.en.ts / siteContent.zh.ts / siteContent.fr.ts.
  */
 
 export const SEO = {
   en: {
-    title:
-      "BIPAYHI — Regulated Stablecoin Liquidity and Settlement Infrastructure",
+    title: "HIPAYHI — CAD & USDC Wallet for Canada",
     description:
-      "BIPAYHI provides regulated digital asset liquidity, stablecoin conversion, and cross-border settlement infrastructure for businesses and investors.",
+      "A Canadian CAD and USDC wallet platform for deposits, conversion, withdrawals, and planned payment features.",
   },
   zh: {
-    title: "BIPAYHI — 受监管的稳定币流动性与结算基础设施",
+    title: "HIPAYHI — 加拿大 CAD 与 USDC 双钱包",
     description:
-      "BIPAYHI 为企业和投资者提供受监管的数字资产流动性、稳定币转换与跨境结算基础设施。",
+      "面向加拿大居民的 CAD 与 USDC 双钱包平台，支持入金、兑换、提现及规划中的支付功能。",
   },
-  ka: {
-    title:
-      "BIPAYHI — რეგულირებადი სტეიბლკოინ ლიკვიდობის და ანგარიშსწორების ინფრასტრუქტურა",
+  fr: {
+    title: "HIPAYHI — Portefeuille CAD et USDC au Canada",
     description:
-      "BIPAYHI უზრუნველყოფს რეგულირებად ციფრული აქტივების ლიკვიდობას, სტეიბლკოინის კონვერტაციას და ტრანსსასაზღვრო ანგარიშსწორების ინფრასტრუქტურას ბიზნესებისა და ინვესტორებისთვის.",
+      "Une plateforme canadienne de portefeuilles CAD et USDC pour les dépôts, la conversion, les retraits et les fonctions de paiement prévues.",
   },
 } as const;

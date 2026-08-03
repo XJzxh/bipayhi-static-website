@@ -14,13 +14,15 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Logo and email */}
           <div className="flex items-center gap-3">
-            <Image
-              src={BRAND.iconPath}
-              alt={`${BRAND.name} logo`}
-              width={40}
-              height={40}
-              className="h-10 w-10 rounded-full object-contain"
-            />
+            <div className="relative h-10 w-24 overflow-hidden" aria-hidden="true">
+              <Image
+                src={BRAND.iconPath}
+                alt=""
+                fill
+                sizes="96px"
+                className="object-cover scale-[1.7] brightness-0 invert"
+              />
+            </div>
             <div>
               <p className="text-white font-bold">{BRAND.name}</p>
               <a

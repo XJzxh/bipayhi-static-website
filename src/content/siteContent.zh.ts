@@ -2,13 +2,12 @@ import type { SiteContent } from "./types";
 
 const zh: SiteContent = {
   BRAND: {
-    name: "BIPAYHI",
+    name: "HIPAYHI",
     shortName: "CM",
-    tagline:
-      "受监管的数字资产流动性与结算基础设施，专注稳定币兑换与跨境结算。",
-    email: "support@bipayhi.com",
-    logoPath: "/Bipayhi_icon.png",
-    iconPath: "/Bipayhi_icon.png",
+    tagline: "面向加拿大居民的 CAD 与 USDC 双钱包服务。",
+    email: "support@hipayhi.com",
+    logoPath: "/hipayhi_logo.png",
+    iconPath: "/hipayhi_logo.png",
   },
 
   NAV: {
@@ -22,147 +21,159 @@ const zh: SiteContent = {
   },
 
   HERO: {
-    badge: "受监管的数字资产基础设施",
-    title: "受监管的稳定币流动性与结算基础设施",
+    badge: "加拿大 CAD 与 USDC 双钱包",
+    title: "安心管理 CAD 与 USDC",
     subtitle:
-      "BIPAYHI 为企业和投资者提供稳定币流动性转换、跨境转移与结算支持，通过结构化的数字资产基础设施连接真实商业场景。",
-    ctaContact: "咨询结算需求",
-    ctaLearn: "了解基础设施",
+      "HIPAYHI 是面向加拿大已验证居民的支付应用，可在同一账户中存入、持有、兑换和提取 CAD 与 USDC。",
+    ctaContact: "联系 HIPAYHI",
+    ctaLearn: "了解钱包服务",
   },
 
   ABOUT: {
     eyebrow: "关于我们",
-    title: "持牌数字资产结算基础设施",
+    title: "一个账户管理 CAD 与 USDC",
     paragraphs: [
-      "BIPAYHI 是一家持牌数字资产流动性与结算基础设施提供商，服务于企业客户、投资者和跨境交易场景。公司专注于稳定币转换、流动性获取和可记录的结算流程，为真实商业活动提供数字资产基础设施支持。",
-      "BIPAYHI 的基础设施连接数字资产与实体经济——稳定币转换、结构化结算记录、合规工作流和可追溯的交易流程，而非投机性交易服务。",
+      "HIPAYHI 面向年满 18 周岁的加拿大居民，为用户提供清晰的加元与 USDC 管理方式。",
+      "通过移动应用和网页端，完成验证的用户可通过银行转账为 CAD 钱包入金、接收 USDC、进行 CAD 与 USDC 兑换、提取资金，并在更多支付功能上线后使用。",
     ],
     stats: [
-      { label: "稳定币转换" },
-      { label: "跨境结算" },
-      { label: "合规工作流" },
-      { label: "可记录流程" },
+      { label: "CAD 钱包" },
+      { label: "USDC 钱包" },
+      { label: "CAD ↔ USDC 兑换" },
+      { label: "敬请期待" },
     ],
   },
 
   SERVICES: {
     eyebrow: "我们的服务",
-    title: "业务范围",
+    title: "钱包与支付服务",
     description:
-      "面向受监管金融业务的稳定币流动性与结算服务。",
+      "HIPAYHI 计划在一个已验证账户中连接加拿大支付通道与 USDC 钱包。",
     cards: [
       {
-        title: "稳定币转换",
+        title: "CAD 入金",
         description:
-          "围绕稳定币与法币相关结算需求，提供结构化转换服务，并通过清晰的报价与执行流程支持商业使用场景。",
-        icon: "refresh",
+          "通过银行转账为 HIPAYHI CAD 钱包入金，相关交易须满足身份验证、限额和筛查要求。",
+        icon: "wallet",
       },
       {
-        title: "跨境结算",
+        title: "USDC 存入与提取",
         description:
-          "为跨境交易流提供结算支持，适用于传统银行通道可能存在延迟、摩擦或地域限制的场景。",
+          "通过受支持的 Solana 与 Sui 地址接收或发送 USDC，并进行钱包筛查和提现控制。",
         icon: "send",
       },
       {
-        title: "流动性接入",
+        title: "CAD ↔ USDC 兑换",
         description:
-          "通过资金库存管理、交易所流动性获取和合作流动性渠道，支持稳定币流动性需求。",
-        icon: "layers",
+          "在 HIPAYHI 内部账本中兑换 CAD 与 USDC，并在确认前显示报价及适用点差。",
+        icon: "refresh",
       },
       {
-        title: "合规准入支持",
+        title: "CAD 提现",
         description:
-          "在交易执行前进行 KYC / KYB、交易目的审核、文件检查和基于风险的审批流程。",
-        icon: "user-check",
+          "通过银行转账将符合条件的 CAD 余额提取至加拿大银行账户。",
+        icon: "currency",
+      },
+      {
+        title: "敬请期待",
+        description:
+          "更多日常支付功能正在准备中，具体信息将在确认后公布。",
+        icon: "transfer",
+      },
+      {
+        title: "HIPAYHI Plus",
+        description:
+          "计划推出的订阅等级，包括更高限额、更低兑换点差、费用优惠和优先客服。",
+        icon: "chart",
       },
     ],
   },
 
   TECHNOLOGY: {
     eyebrow: "技术与安全",
-    title: "面向机构使用的基础设施",
+    title: "服务双币钱包的技术平台",
     description:
-      "通过结构化准入、流动性协调、交易记录和报告流程，支持可控的数字资产结算运营。",
+      "计划中的平台将移动端与网页端、CAD 支付处理、USDC 托管、合规筛查和每日对账整合在一起。",
     features: [
       {
-        title: "客户接入",
+        title: "移动端与网页端",
         description:
-          "基于 API 的准入通道，支持报价请求、交易发起、结算指令和报告查询。不同用户类型配备基于角色的权限和访问控制。",
+          "React Native 移动应用和响应式网页端用于查看余额、入金、兑换、提现、即将上线的支付功能和交易记录。",
       },
       {
-        title: "合规层",
+        title: "KYC 与交易筛查",
         description:
-          "执行前的 KYC / KYB 验证、制裁筛查、交易目的审核以及基于风险的审批路由。",
+          "账户使用前及使用过程中执行身份验证、制裁筛查、交易监控和基于风险的人工审核。",
       },
       {
-        title: "流动性引擎",
+        title: "CAD 支付处理",
         description:
-          "整合交易所、OTC 和资金库流动性来源，实现稳定币流动性的自动化路由和执行协调。",
+          "银行转账指令将用户 CAD 钱包连接到加拿大支付处理与资金保护流程。",
       },
       {
-        title: "资金与结算",
+        title: "USDC 托管与监控",
         description:
-          "支持 USDT 和 USDC 的多链结算执行、钱包管理、交易授权和余额对账。",
+          "Cregis 钱包基础设施和区块链监控计划支持 Solana 与 Sui 网络上的 USDC 存入和提取。",
       },
       {
-        title: "对账与报告",
+        title: "资金保护与对账",
         description:
-          "交易记录、结算确认、余额追踪以及面向运营和审计的定期报告。",
+          "每日余额对账、资金归集、交易记录、访问控制和事件响应流程用于支持可问责运营。",
       },
     ],
   },
 
   WHY_US: {
-    eyebrow: "为什么选择 BIPAYHI",
-    title: "合规的稳定币运营方式",
+    eyebrow: "为什么选择 HIPAYHI",
+    title: "专注加拿大 CAD 与 USDC 使用场景",
     description:
-      "BIPAYHI 面向需要稳定币流动性与结算服务的企业，在受监管、可控的运营框架下提供服务。",
+      "HIPAYHI 聚焦明确的加拿大使用场景：帮助完成验证的居民在 CAD 钱包与 USDC 钱包之间管理资金。",
     visualCard: {
-      title: "结算基础设施网络",
+      title: "CAD 与 USDC 资金流程",
       description:
-        "连接合规审核、流动性协调、结算执行与记录报告流程的结构化数字资产基础设施层。",
-      badges: ["KYC / KYB", "USDT / USDC", "报告", "多链"],
+        "一个账户连接已验证用户、CAD 支付通道、USDC 钱包、内部兑换、提现和交易记录。",
+      badges: ["CAD 钱包", "USDC 钱包", "银行转账", "KYC / AML"],
     },
     reasons: [
       {
-        title: "多辖区监管布局",
+        title: "加拿大 PSP 与 MSB 注册",
         description:
-          "在格鲁吉亚和加拿大已获牌照或注册，欧盟扩展处于监管评估阶段。每个辖区的运营均基于其特定的监管框架和要求。",
-        icon: "globe",
-      },
-      {
-        title: "合规优先运营模式",
-        description:
-          "在执行前将 KYC / KYB 验证、交易目的审核、制裁筛查和交易监控整合到工作流程中。",
+          "HIPAYHI 已在加拿大银行注册为支付服务提供商，并在 FINTRAC 注册为货币服务企业。FINTRAC 注册不代表认可或牌照许可。",
         icon: "shield-check",
       },
       {
-        title: "结算导向的基础设施",
+        title: "透明的 CAD–USDC 兑换",
         description:
-          "基础设施围绕稳定币转换、跨境结算和可记录流程设计，而非投机交易或零售服务。",
+          "用户确认内部账本兑换前，会看到 CAD–USDC 报价及适用点差。",
         icon: "network",
       },
       {
-        title: "运营控制与报告",
+        title: "资金保护与监控",
         description:
-          "对账、内部控制、审计追踪和报告能力，满足机构级交易对手监督要求。",
+          "运营模式包含 KYC、交易筛查、每日对账、资金保护安排和书面事件响应流程。",
         icon: "clipboard-list",
+      },
+      {
+        title: "面向个人用户的体验",
+        description:
+          "入金、兑换、提现、即将上线的支付功能、限额和交易记录计划在同一移动端与网页端体验中管理。",
+        icon: "chart",
       },
     ],
   },
 
   CONTACT: {
     eyebrow: "联系",
-    title: "与我们的团队沟通",
+    title: "对 HIPAYHI 有疑问？",
     description:
-      "请告诉我们您的流动性、结算或数字资产转换需求。我们的团队会审核您的咨询，并与您沟通后续步骤。",
+      "您可以咨询 CAD 或 USDC 入金、兑换、提现、即将上线的功能、账户资格或计划上线时间。",
     fields: {
       name: { label: "姓名", placeholder: "您的姓名", required: true },
-      email: { label: "邮箱", placeholder: "you@company.com", required: true },
-      company: { label: "公司", placeholder: "公司名称", required: false },
+      email: { label: "邮箱", placeholder: "you@example.com", required: true },
+      company: { label: "电话（选填）", placeholder: "您的电话号码", required: false },
       message: {
         label: "留言",
-        placeholder: "请简要说明您的结算场景、预期交易流程或业务需求……",
+        placeholder: "请告诉我们您想了解的 HIPAYHI 相关问题……",
         required: true,
       },
     },
@@ -174,7 +185,7 @@ const zh: SiteContent = {
     mailtoBodyFields: {
       name: "姓名",
       email: "邮箱",
-      company: "公司",
+      company: "电话",
       message: "留言",
     },
   },
@@ -188,114 +199,98 @@ const zh: SiteContent = {
     ],
     copyright: "保留所有权利。",
     disclaimer:
-      "BIPAYHI 提供数字资产流动性与结算服务，相关服务需符合适用的监管、合规和客户准入要求。",
+      "HIPAYHI 已在加拿大银行注册为 PSP，并在 FINTRAC 注册为 MSB。FINTRAC 注册不代表认可或牌照许可。服务须视账户资格、上线安排、合规审核和适用条款而定。",
   },
 
   SEO: {
-    title:
-      "BIPAYHI — 受监管的稳定币流动性与结算基础设施",
+    title: "HIPAYHI — 加拿大 CAD 与 USDC 双钱包",
     description:
-      "BIPAYHI 为企业和投资者提供受监管的数字资产流动性、稳定币转换与跨境结算基础设施。",
+      "面向加拿大居民的 CAD 与 USDC 双钱包平台，支持入金、兑换、提现及规划中的支付功能。",
   },
 
   HERO_VISUAL: {
-    title: "全球结算网络",
-    subtitle: "跨连接结算区域的结构化稳定币流动性基础设施",
-    regions: ["北美", "欧洲", "亚洲", "高加索"],
-    stablecoinPanel: { tokens: "USDT / USDC", description: "流动性可用" },
-    compliancePanel: { status: "KYC / KYB", description: "已验证" },
-    settlementPanel: { status: "结算路由", description: "活跃中" },
-    multiChainPanel: { label: "多链支持", description: "支持的网络" },
-    footerNote: "基础设施监控 — 所有系统正常",
-    multiChainSectionTitle: "多链稳定币结算通道",
+    title: "CAD 与 USDC 双钱包",
+    subtitle: "面向加拿大居民的双币支付账户",
+    regions: ["加拿大"],
+    stablecoinPanel: { tokens: "CAD / USDC", description: "双钱包账户" },
+    compliancePanel: { status: "KYC / AML", description: "需要完成验证" },
+    settlementPanel: { status: "内部兑换", description: "确认前显示报价" },
+    multiChainPanel: { label: "USDC 网络", description: "计划上线支持" },
+    footerNote: "功能须视上线安排和账户资格而定",
+    multiChainSectionTitle: "USDC 存入网络",
     multiChainRails: [
-      { chain: "TRON", assets: "USDT", status: "可用", iconPath: "/chains/tron.svg" },
-      { chain: "Ethereum", assets: "USDT / USDC", status: "可用", iconPath: "/chains/ethereum.svg" },
-      { chain: "BNB Chain", assets: "USDT", status: "可用", iconPath: "/chains/bnb.svg" },
-      { chain: "Polygon", assets: "USDC", status: "就绪", iconPath: "/chains/polygon.svg" },
-      { chain: "Solana", assets: "USDC", status: "就绪", iconPath: "/chains/solana.svg" },
+      { chain: "Solana", assets: "USDC", status: "上线支持", iconPath: "/chains/solana.svg" },
+      { chain: "Sui", assets: "USDC", status: "上线支持", iconPath: "/chains/sui.png" },
     ],
-    chips: ["USDT", "USDC", "多链"],
+    chips: ["USDC", "Solana", "Sui"],
   },
 
   SERVICES_FLOW: {
-    title: "结算流程",
+    title: "使用流程",
     steps: [
-      "客户请求",
-      "KYC / KYB 审核",
-      "报价与审批",
-      "流动性执行",
-      "对账与记录",
+      "创建账户",
+      "完成 KYC",
+      "存入 CAD 或 USDC",
+      "兑换或提取",
+      "查看交易记录",
     ],
   },
 
   TECH_ARCH: {
     title: "架构概览",
     layers: [
-      "客户接入",
-      "合规层",
-      "流动性引擎",
-      "资金与结算",
-      "对账与报告",
+      "用户应用",
+      "KYC 与 AML",
+      "CAD 与 USDC 钱包",
+      "支付与托管",
+      "对账",
     ],
   },
 
   REGULATORY: {
     eyebrow: "合规",
-    title: "监管布局",
+    title: "已在加拿大完成注册",
     description:
-      "BIPAYHI 正在围绕关键司法辖区构建受监管的数字资产基础设施，通过已获牌照的运营基础和清晰的区域扩展规划，支持跨境稳定币流动性与结算服务。",
+      "HIPAYHI 持有与 business plan 所述支付及虚拟货币服务相关的加拿大注册。",
     jurisdictions: [
-      {
-        country: "格鲁吉亚",
-        flagPath: "/flags/georgia.svg",
-        status: "已获牌照",
-        description: "数字资产服务提供商监管框架",
-      },
       {
         country: "加拿大",
         flagPath: "/flags/canada.svg",
-        status: "已获牌照",
-        description: "数字资产与金融服务合规框架",
-      },
-      {
-        country: "欧盟",
-        flagPath: "/flags/eu.svg",
-        status: "规划扩展",
-        description: "监管路径评估中",
+        status: "已注册",
+        description: "加拿大银行支付服务提供商注册及 FINTRAC 货币服务企业注册",
       },
     ],
   },
 
   PARTNERS: {
-    eyebrow: "生态",
-    title: "合作伙伴生态",
+    eyebrow: "服务模式",
+    title: "计划采用的服务提供商",
     description:
-      "BIPAYHI 通过金融、流动性、合规、托管和技术服务生态，为安全、可扩展的数字资产结算运营提供支持。",
+      "业务计划列明了 CAD 支付、USDC 托管、身份验证、交易监控及其他待上线功能所需的专业服务角色。",
     categories: [
       {
-        title: "银行与支付合作",
-        description: "支持法币通道、结算账户和支付连接能力。",
+        title: "DCBank",
+        description: "计划提供 CAD 银行转账处理和信托账户资金保护支持。",
         icon: "bank",
       },
       {
-        title: "流动性提供方",
-        description: "支持稳定币流动性、OTC 执行和交易所流动性获取。",
+        title: "InterCash",
+        description: "计划支持更多支付功能；具体可用性和细节将在确认后公布。",
         icon: "liquidity",
       },
       {
-        title: "托管与钱包基础设施",
-        description: "支持安全钱包运营、资产控制和交易授权流程。",
+        title: "Cregis",
+        description: "计划提供 USDC 钱包基础设施、托管控制和区块链转账支持。",
         icon: "custody",
       },
       {
-        title: "KYC / AML 服务商",
-        description: "支持身份验证、制裁筛查、交易监控和风险审核。",
+        title: "Trulioo / Persona",
+        description: "计划为加拿大居民提供身份验证、文件检查和账户准入支持。",
         icon: "kyc",
       },
       {
-        title: "技术与 API 集成",
-        description: "支持 API 连接、运营自动化、报告生成和平台集成。",
+        title: "Chainalysis",
+        description: "计划为 USDC 活动提供区块链地址筛查和交易监控。",
         icon: "api",
       },
     ],
@@ -303,44 +298,44 @@ const zh: SiteContent = {
 
   GOVERNANCE: {
     eyebrow: "治理",
-    title: "运营治理",
+    title: "业务计划中的运营控制",
     description:
-      "BIPAYHI 围绕法律、合规、技术、流动性、财务、运营和审计职能建立内部控制体系，以支持受监管的数字资产运营。",
+      "运营模式结合 RPAA 义务、AML 控制、资金保护、对账、供应商管理、安全和事件响应。",
     areas: [
       {
-        title: "法律与监管",
+        title: "RPAA 风险与事件响应",
         description:
-          "在适用司法辖区持有牌照，履行监管报告义务，开展法律审查与外部顾问支持。",
+          "建立运营风险和事件响应框架，覆盖升级、控制、记录及适用的监管报告。",
         icon: "gavel",
       },
       {
-        title: "反洗钱 / 合规",
+        title: "AML / KYC 与 FINTRAC 报告",
         description:
-          "KYC / KYB 流程、制裁筛查、交易监控及定期合规审查。",
+          "执行身份验证、制裁筛查、交易监控、强化审核，并在需要时履行监管报告。",
         icon: "shield-check",
       },
       {
-        title: "技术与安全",
+        title: "访问与钱包安全",
         description:
-          "访问控制、多重签名钱包配置、密钥管理与事件响应流程。",
+          "采用基于角色的访问控制、钱包授权、密钥管理、监控、备份和恢复计划。",
         icon: "lock",
       },
       {
-        title: "流动性运营",
+        title: "资金保护与每日归集",
         description:
-          "敞口追踪、交易对手风险评估与流动性渠道结算最终性验证。",
+          "超过运营缓冲的 CAD 与 USDC 余额计划归集至指定的资金保护账户。",
         icon: "arrows",
       },
       {
-        title: "财务与报告",
+        title: "每日对账与记录",
         description:
-          "结算记录、余额对账、内部审批流程与运营报告。",
+          "将用户账本与银行、托管方余额进行对账，并保留交易日志和审计追踪。",
         icon: "chart-bar",
       },
       {
-        title: "独立审计",
+        title: "供应商管理与业务连续性",
         description:
-          "定期内部审查、交易抽样、流程测试与审计追踪文档管理。",
+          "计划涵盖服务水平、业务连续性、灾难恢复、测试和年度资金保护确认。",
         icon: "clipboard-check",
       },
     ],
